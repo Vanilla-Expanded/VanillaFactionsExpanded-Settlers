@@ -5,6 +5,9 @@
     <defName>StoolBar</defName>
     <label>bar stool</label>
     <description>A simple bar stool.</description>
+    <replaceTags>
+      <li>Chair</li>
+    </replaceTags>
     <graphicData>
       <texPath>Things/Buildings/BarStool/BarStool</texPath>
       <graphicClass>Graphic_Single</graphicClass>
